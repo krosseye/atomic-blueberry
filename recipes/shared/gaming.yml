@@ -10,7 +10,13 @@ modules:
   - type: dnf
     install:
       packages:
+        - mokutil
+        - openssl
+        - sbsigntools
         - steam-devices
+        - tpm2-tools
+
+  - type: justfiles
 
   - type: default-flatpaks
     configurations:

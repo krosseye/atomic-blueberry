@@ -25,6 +25,8 @@ The highlights are below. The full package list lives in [recipes/shared/](recip
 
 Apps are installed as Flatpaks from [Flathub](https://flathub.org/) on first boot. This includes Firefox, which replaces the Fedora RPM version.
 
+Run `ujust check-anticheat` to check the current boot against the Easy Anti-Cheat Linux v2 requirements. The checker is adapted from Bazzite's original recipe by tedohayer. [Attribution and license](files/system/usr/share/licenses/atomic-blueberry-anticheat/NOTICE)
+
 ## Installation Options
 
 > [!IMPORTANT]  

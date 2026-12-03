@@ -1,0 +1,14 @@
+Atomic Blueberry's `ujust check-anticheat` is adapted from Bazzite's
+Easy Anti-Cheat Linux v2 readiness checker.
+
+The original recipe was authored by tedohayer and contributed to
+Universal Blue's Bazzite project in pull request #6065.
+https://github.com/ublue-os/bazzite/pull/6065
+
+The launch-day readiness checks are based on Bazzite's update in
+pull request #6481, merged as commit 1653cd47ed2b03afe1f28140ef9fc7a0908c8f70.
+https://github.com/ublue-os/bazzite/pull/6481
+
+The upstream recipe is licensed under Apache License 2.0. A copy of
+the license accompanies this notice.
+https://github.com/ublue-os/bazzite/blob/main/LICENSE
