@@ -1,5 +1,5 @@
 Vapor theme files from Valve's steamdeck-kde-presets package, licensed GPL-2.0 (see each theme's metadata.json).
-Source: https://steamdeck-packages.steamos.cloud/archlinux-mirror/jupiter-main/os/x86_64/steamdeck-kde-presets-3.9.6-1-any.pkg.tar.zst
-Version: 3.9.6-1
-SHA256: ca1c4d026ed730916f31d2467bb4beb04e32d88c9fc9f68d652cc0925d3b076c
+Source: https://steamdeck-packages.steamos.cloud/archlinux-mirror/jupiter-main/os/x86_64/steamdeck-kde-presets-3.9.7-1-any.pkg.tar.zst
+Version: 3.9.7-1
+SHA256: dce52ca5ad1b4d426ae6efbaafd08ecb9bc47467a82f5d237561e6221d4abb7d
 Updated by .github/scripts/update-vapor-theme.sh. Do not edit these files by hand.
