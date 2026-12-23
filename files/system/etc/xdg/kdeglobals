@@ -1,0 +1,6 @@
+[KDE]
+LookAndFeelPackage=com.valve.vapor.desktop
+DefaultDarkLookAndFeel=com.valve.vapor.desktop
+
+[Desktop Entry]
+DefaultProfile=Vapor.profile

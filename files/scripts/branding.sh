@@ -21,3 +21,7 @@ IMAGE_VERSION=$VERSION_ID.$(date -u +%Y%m%d)
 EOF
 
 gtk-update-icon-cache -f /usr/share/icons/hicolor
+
+VAPOR_DEFAULTS=/usr/share/plasma/look-and-feel/com.valve.vapor.desktop/contents/defaults
+sed -i 's/^Theme=breeze-dark$/Theme=Papirus-Dark/' "$VAPOR_DEFAULTS"
+grep -qx 'Theme=Papirus-Dark' "$VAPOR_DEFAULTS"
