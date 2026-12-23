@@ -30,14 +30,17 @@ modules:
       - scope: system
         install:
           - org.mozilla.firefox
+          - org.kde.haruna
+          - org.kde.kalk
+          - org.kde.kdenlive
           - org.kde.okular
-          - org.onlyoffice.desktopeditors
+          - org.kde.skanpage
           - io.github.nyre221.kiview
+          - com.interversehq.qView
+          - org.onlyoffice.desktopeditors
           - org.chromium.Chromium
           - org.chromium.Chromium.Codecs
           - com.usebottles.bottles
-          - org.kde.kdenlive
-          - org.kde.haruna
           - com.obsproject.Studio
           - org.freedesktop.Platform.VulkanLayer.OBSVkCapture
           - com.obsproject.Studio.Plugin.OBSVkCapture

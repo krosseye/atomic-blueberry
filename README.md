@@ -19,7 +19,7 @@ The highlights are below. The full package list lives in [recipes/shared/](recip
 
 - **Gaming:** Steam, Heroic Games Launcher, MangoHud and gamescope, plus Xbox controller drivers ([xone](https://github.com/dlundqvist/xone) for the USB/wireless dongle, [xpadneo](https://github.com/atar-axis/xpadneo) for Bluetooth)
 - **Content creation:** OBS Studio with Vulkan game capture and a working virtual camera, Kdenlive
-- **Development:** [VSCodium](https://vscodium.com/) (installed as an RPM, so its terminal and dev containers work with the host), Distrobox via BoxBuddy, GNOME Boxes for virtual machines
+- **Development:** [VSCodium](https://vscodium.com/) (installed as an RPM, so its terminal and dev containers work with the host), Distrobox via Kontainer, GNOME Boxes for virtual machines
 - **Desktop:** Valve's Vapor theme from the Steam Deck
 - **Nvidia image:** Nvidia's open driver built in (GTX 16 / RTX 20 series and newer)
 

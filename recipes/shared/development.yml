@@ -17,7 +17,7 @@ modules:
     configurations:
       - scope: system
         install:
-          - io.github.dvlv.boxbuddyrs
+          - io.github.DenysMb.Kontainer
           - org.gnome.Boxes
 
   - type: fonts
