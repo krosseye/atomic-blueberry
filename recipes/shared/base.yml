@@ -35,6 +35,7 @@ modules:
           - org.kde.kdenlive
           - org.kde.okular
           - org.kde.skanpage
+          - org.gnome.Snapshot
           - io.github.nyre221.kiview
           - com.interversehq.qView
           - org.onlyoffice.desktopeditors
@@ -42,8 +43,8 @@ modules:
           - org.chromium.Chromium.Codecs
           - com.usebottles.bottles
           - com.obsproject.Studio
-          - org.freedesktop.Platform.VulkanLayer.OBSVkCapture
           - com.obsproject.Studio.Plugin.OBSVkCapture
+          - org.freedesktop.Platform.VulkanLayer.OBSVkCapture
 
   - from-file: ./shared/gaming.yml
   - from-file: ./shared/development.yml
