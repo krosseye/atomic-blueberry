@@ -1,0 +1,72 @@
+[Default Applications]
+# Web
+text/html=org.mozilla.firefox.desktop
+application/xhtml+xml=org.mozilla.firefox.desktop
+x-scheme-handler/http=org.mozilla.firefox.desktop
+x-scheme-handler/https=org.mozilla.firefox.desktop
+
+# Documents
+application/pdf=org.kde.okular.desktop
+application/epub+zip=org.kde.okular.desktop
+application/postscript=org.kde.okular.desktop
+image/vnd.djvu=org.kde.okular.desktop
+application/vnd.comicbook+zip=org.kde.okular.desktop
+application/vnd.comicbook-rar=org.kde.okular.desktop
+
+# Office
+application/msword=org.onlyoffice.desktopeditors.desktop
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=org.onlyoffice.desktopeditors.desktop
+application/vnd.oasis.opendocument.text=org.onlyoffice.desktopeditors.desktop
+application/rtf=org.onlyoffice.desktopeditors.desktop
+application/vnd.ms-excel=org.onlyoffice.desktopeditors.desktop
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=org.onlyoffice.desktopeditors.desktop
+application/vnd.oasis.opendocument.spreadsheet=org.onlyoffice.desktopeditors.desktop
+text/csv=org.onlyoffice.desktopeditors.desktop
+application/vnd.ms-powerpoint=org.onlyoffice.desktopeditors.desktop
+application/vnd.openxmlformats-officedocument.presentationml.presentation=org.onlyoffice.desktopeditors.desktop
+application/vnd.oasis.opendocument.presentation=org.onlyoffice.desktopeditors.desktop
+
+# Images
+image/png=com.interversehq.qView.desktop
+image/jpeg=com.interversehq.qView.desktop
+image/gif=com.interversehq.qView.desktop
+image/webp=com.interversehq.qView.desktop
+image/bmp=com.interversehq.qView.desktop
+image/tiff=com.interversehq.qView.desktop
+image/avif=com.interversehq.qView.desktop
+image/heif=com.interversehq.qView.desktop
+image/jxl=com.interversehq.qView.desktop
+image/svg+xml=com.interversehq.qView.desktop
+image/x-icon=com.interversehq.qView.desktop
+
+# Video
+video/mp4=org.kde.haruna.desktop
+video/x-matroska=org.kde.haruna.desktop
+video/webm=org.kde.haruna.desktop
+video/quicktime=org.kde.haruna.desktop
+video/x-msvideo=org.kde.haruna.desktop
+video/mpeg=org.kde.haruna.desktop
+video/ogg=org.kde.haruna.desktop
+video/x-flv=org.kde.haruna.desktop
+video/mp2t=org.kde.haruna.desktop
+
+# Audio
+audio/mpeg=org.kde.haruna.desktop
+audio/flac=org.kde.haruna.desktop
+audio/ogg=org.kde.haruna.desktop
+audio/x-vorbis+ogg=org.kde.haruna.desktop
+audio/x-opus+ogg=org.kde.haruna.desktop
+audio/x-wav=org.kde.haruna.desktop
+audio/mp4=org.kde.haruna.desktop
+audio/aac=org.kde.haruna.desktop
+audio/x-matroska=org.kde.haruna.desktop
+
+# Text and code
+text/plain=org.kde.kwrite.desktop
+text/markdown=codium.desktop
+text/x-python=codium.desktop
+application/x-shellscript=codium.desktop
+application/json=codium.desktop
+application/xml=codium.desktop
+application/x-yaml=codium.desktop
+application/toml=codium.desktop
